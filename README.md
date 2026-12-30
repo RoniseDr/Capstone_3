@@ -51,4 +51,4 @@ The analysis incorporates both online and in-store sales to support data-driven 
 
 ## Video Walkthrough
 
-[Watch the Capstone 3 Power BI Walkthrough](https://youtu.be/oktTmeAQAzl)
+[Watch the Capstone 3 Power BI Walkthrough](https://youtu.be/oktYmeAQAzl)
