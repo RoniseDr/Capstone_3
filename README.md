@@ -51,6 +51,4 @@ The analysis incorporates both online and in-store sales to support data-driven 
 
 ## Video Walkthrough
 
-[Watch the Capstone 3 Power BI Walkthrough](PASTE_YOUTUBE_LINK_HERE)
-
-Duration: 10 minutes, 21 seconds.
+[Watch the Capstone 3 Power BI Walkthrough](https://youtu.be/oktTmeAQAzl)
