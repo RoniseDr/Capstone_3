@@ -1,4 +1,4 @@
-# Capstone 3 — EmporiUm Sales Analysis with Power BI
+# Capstone 3 -- EmporiUm Sales Analysis with Power BI
 
 ## Project Overview
 
@@ -102,7 +102,7 @@ The fuzzy merge was replaced with an exact-match Left Outer join.
 ### Record Count Reconciliation
 
 | Table | Before Correction | After Correction |
-
+|---|---:|---:|
 | Store Sales | 3,644,496 | 335,129 |
 | Online Sales | 127,965 | 127,965 |
 | Combined Sales | 3,772,461 | 463,094 |
@@ -129,4 +129,4 @@ This correction reinforced the importance of:
 
 [Watch the Original Capstone 3 Power BI Walkthrough](https://youtu.be/oktYmeAQAzI)
 
-**Revision Note — December 31, 2026:** The original video and in-class presentation were completed before the data reconciliation correction. Revenue figures and rankings presented in the original recording have been superseded by the corrected findings documented in this README.
+**Revision Note: December 31, 2026:** The original video and in-class presentation were completed before the data reconciliation correction. Revenue figures and rankings presented in the original recording have been superseded by the corrected findings documented in this README.
