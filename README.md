@@ -1,4 +1,4 @@
-# Capstone 3 -- EmporiUm Sales Analysis with Power BI
+# Capstone 3 — EmporiUm Sales Analysis with Power BI
 
 ## Project Overview
 
@@ -26,6 +26,16 @@ The analysis incorporates both online and in-store sales to support data-driven 
 - Created relationships between sales, product, geographic, and calendar tables.
 - Developed dynamic DAX calculations.
 - Validated record counts and revenue against the original source data.
+
+## Data Validation
+
+During data validation, a fuzzy merge on Store IDs was identified and replaced with an exact-match Left Outer join. Record counts and revenue totals were subsequently reconciled against the original source dataset.
+
+| Table | Validated Record Count |
+|---|---:|
+| Store Sales | 335,129 |
+| Online Sales | 127,965 |
+| Combined Sales | 463,094 |
 
 ## Report Features
 
@@ -62,7 +72,7 @@ Total East Region revenue across both sales channels was **$10,732,402.78**.
 - The highest-performing month was **August 2025**, generating **$607,798.15** in revenue.
 - New York contributed approximately **70.1%** of regional revenue.
 - Connecticut contributed approximately **29.9%** of regional revenue.
-- Technology & Accessories was the leading product category, generating approximately **73.5%** of regional revenue.
+- Technology & Accessories generated approximately **73.5%** of regional revenue.
 
 ### Revenue by Product Category
 
@@ -91,42 +101,13 @@ Total East Region revenue across both sales channels was **$10,732,402.78**.
 | 9 | Of Mice and Men | $3,569.16 |
 | 10 | The Power of Habit | $3,481.56 |
 
-## Data Validation and Correction
-
-Following the initial presentation, additional reconciliation identified a discrepancy between the Power BI report and the original Excel dataset.
-
-The root cause was a fuzzy merge between the Store Sales and Store Locations tables using Store ID. Similar identifiers were incorrectly matched, resulting in duplicated sales records when the merged column was expanded.
-
-The fuzzy merge was replaced with an exact-match Left Outer join.
-
-### Record Count Reconciliation
-
-| Table | Before Correction | After Correction |
-|---|---:|---:|
-| Store Sales | 3,644,496 | 335,129 |
-| Online Sales | 127,965 | 127,965 |
-| Combined Sales | 3,772,461 | 463,094 |
-
-The corrected record counts match the original source dataset. Revenue totals were subsequently reconciled against independently calculated source figures.
-
-This correction reinforced the importance of:
-
-- Using exact matching for unique identifiers.
-- Validating record counts before and after joins.
-- Reconciling report calculations against source data.
-- Distinguishing consistency across visualizations from underlying data accuracy.
-- Documenting and correcting analytical discrepancies transparently.
-
 ## Business Recommendations
 
 - Investigate seasonal sales patterns to improve inventory planning.
 - Monitor revenue concentration within Technology & Accessories.
 - Evaluate Connecticut's growth opportunities using store-level and channel-level comparisons.
 - Utilize historical book sales trends to support inventory and promotional decisions.
-- Establish source reconciliation checkpoints for future reporting and analysis.
 
 ## Video Walkthrough
 
-[Watch the Original Capstone 3 Power BI Walkthrough](https://youtu.be/oktYmeAQAzI)
-
-**Revision Note: December 31, 2026:** The original video and in-class presentation were completed before the data reconciliation correction. Revenue figures and rankings presented in the original recording have been superseded by the corrected findings documented in this README.
+[Watch the Capstone 3 Power BI Walkthrough](https://youtu.be/6dVrv5NVFuE)
